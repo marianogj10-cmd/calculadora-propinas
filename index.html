@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Propinas y Cuentas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Calculadora Avanzada de Propinas</h1>
+    </header>
+
+    <main>
+        <section class="calculadora-propina">
+            <h2>Calcula la propina y el total</h2>
+            <div>
+                <label for="totalCuenta">Total de la cuenta:</label>
+                <input type="number" id="totalCuenta">
+            </div>
+            <div>
+                <label for="porcentajePropina">Porcentaje de propina (%):</label>
+                <input type="number" id="porcentajePropina">
+            </div>
+            <button onclick="calcularPropina()">Calcular</button>
+            <div id="resultadoPropina"></div>
+        </section>
+
+        <section class="dividir-cuenta">
+            <h2>Divide la cuenta entre amigos</h2>
+            <div>
+                <label for="totalADividir">Total a dividir:</label>
+                <input type="number" id="totalADividir">
+            </div>
+            <div>
+                <label for="numeroDePersonas">Número de personas:</label>
+                <input type="number" id="numeroDePersonas">
+            </div>
+            <button onclick="dividirCuenta()">Dividir</button>
+            <div id="resultadoDivision"></div>
+        </section>
+    </main>
+<script src="script.js"></script>
+</body>
+</html>
